@@ -325,7 +325,7 @@ for source in result['sources']:
 
 The main interface where users can search for company research by name and ticker symbol.
 
-![Landing Page](Screenshot%20(30).png)
+![alt text](<Screenshot (723).png>)
 
 **Features:**
 - Clean, intuitive design
@@ -339,7 +339,7 @@ The main interface where users can search for company research by name and ticke
 
 After submitting a query, the system displays a comprehensive research analysis.
 
-![Research Brief](Screenshot%20(31).png)
+![alt text](<Screenshot (724).png>)
 
 **Features:**
 - **Consensus View**: Synthesized market opinion
@@ -353,7 +353,9 @@ After submitting a query, the system displays a comprehensive research analysis.
 
 Complete research brief with confidence scoring and export capabilities.
 
-![Risk Analysis & Export](Screenshot%20(32).png)
+![alt text](<Screenshot (725).png>)
+
+![alt text](<Screenshot (726).png>)
 
 **Features:**
 - **Confidence Score**: AI-estimated reliability (0-1 scale)
