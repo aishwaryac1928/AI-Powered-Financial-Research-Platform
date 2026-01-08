@@ -1,0 +1,482 @@
+/* =============================
+   Base Styles
+   ============================= */
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.5em;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* =============================
+   Tab Navigation
+   ============================= */
+.tab-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.tab {
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 12px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1.1em;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.tab:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+.tab.active {
+  background: white;
+  color: #667eea;
+  border-color: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* =============================
+   Tab Content
+   ============================= */
+.tab-content {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.tab-description {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 1.1em;
+}
+
+/* =============================
+   Research Tab - Forms
+   ============================= */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+input[type="text"],
+textarea {
+  padding: 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 1em;
+  transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+textarea {
+  resize: vertical;
+  font-family: inherit;
+}
+
+button[type="submit"],
+.upload-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 10px;
+  font-size: 1.1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button[type="submit"]:hover:not(:disabled),
+.upload-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =============================
+   Status Messages
+   ============================= */
+.loading {
+  text-align: center;
+  color: #667eea;
+  font-size: 1.1em;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.error {
+  color: #e74c3c;
+  text-align: center;
+  padding: 15px;
+  background: #ffeaea;
+  border-radius: 10px;
+  border: 1px solid #e74c3c;
+}
+
+.success {
+  color: #27ae60;
+  text-align: center;
+  padding: 15px;
+  background: #eafff0;
+  border-radius: 10px;
+  border: 1px solid #27ae60;
+}
+
+/* =============================
+   Research Results
+   ============================= */
+.brief-result {
+  margin-top: 30px;
+  padding: 30px;
+  background: #f8f9fa;
+  border-radius: 15px;
+}
+
+.brief-result h2 {
+  color: #667eea;
+  margin-top: 25px;
+  margin-bottom: 15px;
+  font-size: 1.5em;
+}
+
+.brief-result h2:first-child {
+  margin-top: 0;
+}
+
+.brief-result p {
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.brief-result ul {
+  list-style-position: inside;
+  padding-left: 0;
+}
+
+.brief-result li {
+  margin-bottom: 10px;
+  padding: 10px;
+  background: white;
+  border-radius: 8px;
+  line-height: 1.6;
+}
+
+.confidence-score {
+  font-size: 2em;
+  color: #667eea;
+  font-weight: bold;
+  text-align: center;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+}
+
+.export-btn {
+  margin-top: 20px;
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 10px;
+  font-size: 1.1em;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.export-btn:hover {
+  background: #229954;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(39, 174, 96, 0.4);
+}
+
+/* =============================
+   RAG System Status
+   ============================= */
+.rag-status {
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.rag-status.healthy {
+  background: #d4edda;
+  color: #155724;
+  border: 2px solid #c3e6cb;
+}
+
+.rag-status.error {
+  background: #f8d7da;
+  color: #721c24;
+  border: 2px solid #f5c6cb;
+}
+
+/* =============================
+   RAG Sections
+   ============================= */
+.rag-section {
+  margin-bottom: 40px;
+  padding: 25px;
+  background: #f8f9fa;
+  border-radius: 15px;
+}
+
+.rag-section h2 {
+  color: #667eea;
+  margin-bottom: 20px;
+  font-size: 1.5em;
+}
+
+/* Upload Section */
+.file-input-container {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+input[type="file"] {
+  display: none;
+}
+
+.file-label {
+  flex: 1;
+  padding: 15px;
+  background: white;
+  border: 2px dashed #667eea;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.3s ease;
+  min-width: 200px;
+}
+
+.file-label:hover {
+  background: #f0f0ff;
+  border-color: #764ba2;
+}
+
+.upload-btn {
+  padding: 15px 30px;
+}
+
+/* =============================
+   Query Results
+   ============================= */
+.answer-result {
+  margin-top: 30px;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  border: 2px solid #667eea;
+}
+
+.answer-result h3 {
+  color: #667eea;
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+.answer-result h3:first-child {
+  margin-top: 0;
+}
+
+.answer-text {
+  font-size: 1.1em;
+  line-height: 1.8;
+  color: #333;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border-left: 4px solid #667eea;
+}
+
+.sources {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.source-item {
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border-left: 3px solid #764ba2;
+}
+
+.source-item strong {
+  color: #667eea;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.source-item p {
+  margin: 10px 0;
+  line-height: 1.6;
+  color: #555;
+}
+
+.source-item small {
+  color: #999;
+  font-size: 0.9em;
+}
+
+.no-sources {
+  text-align: center;
+  color: #999;
+  font-style: italic;
+  padding: 20px;
+}
+
+.confidence {
+  text-align: center;
+  font-size: 1.2em;
+  color: #667eea;
+  font-weight: 600;
+  margin-top: 15px;
+  padding: 10px;
+  background: #f0f0ff;
+  border-radius: 8px;
+}
+
+/* =============================
+   Documents List
+   ============================= */
+.documents-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.document-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+}
+
+.document-item:hover {
+  border-color: #667eea;
+  box-shadow: 0 2px 10px rgba(102, 126, 234, 0.1);
+}
+
+.doc-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.doc-info strong {
+  color: #333;
+  font-size: 1em;
+}
+
+.doc-info small {
+  color: #999;
+  font-size: 0.9em;
+}
+
+.delete-btn {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9em;
+  transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+  background: #c0392b;
+  transform: translateY(-1px);
+}
+
+.no-documents {
+  text-align: center;
+  color: #999;
+  font-style: italic;
+  padding: 30px;
+}
+
+/* =============================
+   Responsive Design
+   ============================= */
+@media (max-width: 768px) {
+  .App {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+  }
+
+  .tab-content {
+    padding: 20px;
+  }
+
+  .tab-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .tab {
+    width: 100%;
+  }
+
+  .file-input-container {
+    flex-direction: column;
+  }
+
+  .file-label {
+    min-width: 100%;
+  }
+
+  .upload-btn {
+    width: 100%;
+  }
+}
